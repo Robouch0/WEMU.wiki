@@ -3,7 +3,9 @@ name: Mirror Repository
 on:
   push:
     branches:
-      - "**"
+      - 'main'
+      - 'dev'
+      - '68-fix-ci-mirroring-issue'
 
 jobs:
   mirror:
